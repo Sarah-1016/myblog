@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{ range where .Site.RegularPages "Section" "posts" }}
+<div><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+{{ end }}
+{{ end }}
